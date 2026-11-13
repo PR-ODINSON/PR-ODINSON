@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pr-odinson&label=Profile%20views&color=0e75b6&style=flat" alt="pr-odinson" />
-  <a href="https://linkedin.com/in/prithvirajverma-b58707289"><img src="https://img.shields.io/badge/LinkedIn-Connect-0e76a8?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/prithviraj-verma-b58707289"><img src="https://img.shields.io/badge/LinkedIn-Connect-0e76a8?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:prithraj120@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-c14438?style=flat&logo=gmail&logoColor=white" /></a>
   <a href="https://prithviraj-verma.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6c47ff?style=flat&logo=vercel&logoColor=white" /></a>
   <a href="https://medium.com/@_Odinson_"><img src="https://img.shields.io/badge/Medium-Blog-12100E?style=flat&logo=medium&logoColor=white" /></a>
@@ -13,17 +13,20 @@
 
 ### 🧠 About Me
 
-I'm a pre-final year B.Tech (Computer Engineering) undergrad at **IITRAM**, working at the intersection of **applied AI research** and **production ML/full-stack engineering**. I hold **3 published IEEE papers** (with 3 more under review) in biomedical signal processing, sleep disorder detection, and medical image analysis — and I build systems that take that research from notebook to deployment.
+I'm a final-year B.Tech (Computer Engineering) undergrad at **IITRAM** (graduating Aug 2027), working at the intersection of **applied AI research** and **production ML/full-stack engineering**. I hold **3 published IEEE papers** (with 3 more under review) in biomedical signal processing, sleep disorder detection, and medical image analysis — and I build systems that take that research from notebook to deployment.
 
-- 🔬 Currently researching **brain tumor segmentation with diffusion-based architectures** as a Research Intern at **IIT Indore**
-- 💼 Previously shipped facial recognition + anti-spoofing systems and geospatial monitoring tools as an ML Engineer at **Insolare Energy**
+- 🔬 Currently benchmarking **16+ model configurations across 5 architecture families** (CNN, transformer/hybrid, Mamba/state-space, diffusion, self-supervised) for 3D brain tumor segmentation as a Research Intern at **IIT Indore** — a pure CNN (MedNeXt) beat every Mamba variant at **0.8163 mean Dice**
+- 📜 Granted **Indian Patent No. 600973** (Aug 2026) — ML-based sleep disorder detection from PPG signals
+- 💼 SDE Intern at **Insolare Energy** (Apr 2025 – Present) — shipped facial recognition + anti-spoofing systems and geospatial monitoring tools
 - 🚀 Built LLM-powered vendor onboarding & compliance automation (RAG-based) at **Garnet AI**, Dublin
+- 🤖 Building **StartupX**, an autonomous 6-agent startup validation system (LangChain.js + Groq + NestJS + Supabase)
+- 🌱 First open-source contribution in progress at **TraceRoot.AI** (agent observability platform)
 - 📄 3 IEEE-published papers · 3 manuscripts under review — EEG/PPG signal processing, Vision Transformers, Explainable AI
 - 🏆 2× **Undergraduate Research Award** (IITRAM) · **1st Runner-Up**, IIT Bombay national hackathon
 - 🌱 Currently exploring **Generative AI, LLM agents, and RAG systems**
 - 👨‍💻 All my projects: [github.com/PR-ODINSON](https://github.com/PR-ODINSON)
 - ✍️ I write about ML/DS/hackathons on [Medium](https://medium.com/@_Odinson_)
-- 💬 Ask me about **sleep-signal deep learning, explainable AI, or how to win hackathons**
+- 💬 Ask me about **sleep-signal deep learning, Mamba/state-space models, explainable AI, or how to win hackathons**
 - ⚡ Fun fact: **I can code without coffee. LOL.**
 
 ---
@@ -83,7 +86,7 @@ I'm a pre-final year B.Tech (Computer Engineering) undergrad at **IITRAM**, work
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pr-odinson" alt="pr-odinson streak stats"/>
+  <img src="https://streak-stats.demolab.com/?user=pr-odinson" alt="pr-odinson streak stats"/>
 </p>
 
 <p align="center">
@@ -95,8 +98,8 @@ I'm a pre-final year B.Tech (Computer Engineering) undergrad at **IITRAM**, work
 ### 🌐 Connect with Me
 
 <p align="left">
-<a href="https://linkedin.com/in/prithvirajverma-b58707289" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/prithviraj-verma-b58707289" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
 <a href="https://twitter.com/prithviraj59729" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twitter" height="30" width="40" /></a>
-<a href="https://medium.com/@_odinson_" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="medium" height="30" width="40" /></a>
+<a href="https://medium.com/@_Odinson_" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="medium" height="30" width="40" /></a>
 <a href="https://instagram.com/_.prithviiiiiiiiiiii._" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
 </p>
