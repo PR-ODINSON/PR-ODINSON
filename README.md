@@ -15,7 +15,7 @@
 
 I'm a final-year B.Tech (Computer Engineering) undergrad at **IITRAM** (graduating Aug 2027), working at the intersection of **applied AI research** and **production ML/full-stack engineering**. I hold **3 published IEEE papers** (with 3 more under review) in biomedical signal processing, sleep disorder detection, and medical image analysis — and I build systems that take that research from notebook to deployment.
 
-- 🔬 Currently benchmarking **16+ model configurations across 5 architecture families** (CNN, transformer/hybrid, Mamba/state-space, diffusion, self-supervised) for 3D brain tumor segmentation as a Research Intern at **IIT Indore** — a pure CNN (MedNeXt) beat every Mamba variant at **0.8163 mean Dice**
+- 🔬 Currently researching **brain tumor segmentation with Mamba/state-space architectures** as a Research Intern at **IIT Indore**
 - 📜 Granted **Indian Patent No. 600973** (Aug 2026) — ML-based sleep disorder detection from PPG signals
 - 💼 SDE Intern at **Insolare Energy** (Apr 2025 – Present) — shipped facial recognition + anti-spoofing systems and geospatial monitoring tools
 - 🚀 Built LLM-powered vendor onboarding & compliance automation (RAG-based) at **Garnet AI**, Dublin
