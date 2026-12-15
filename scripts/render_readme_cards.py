@@ -238,7 +238,17 @@ def hero() -> str:
            '<animateTransform attributeName="gradientTransform" type="translate" '
            'values="-1 0;1 0" dur="5.5s" repeatCount="indefinite"/>')
         + "</linearGradient></defs>")
-    s.append(ascii_constellation(782, 62))
+    portrait = ROOT / "data" / "ascii-portrait.txt"
+    if portrait.exists():
+        for r, line in enumerate(portrait.read_text().splitlines()):
+            if line.strip():
+                s.append(
+                    f'<text x="764" y="{56 + r * 7.7:.0f}" font-family="{MONO}" '
+                    f'font-size="8.6" fill="#7a7466" xml:space="preserve" '
+                    f'class="fade" style="animation-delay:{250 + r * 30}ms">'
+                    f'{esc(line)}</text>')
+    else:
+        s.append(ascii_constellation(782, 62))
     s.append(f'<rect x="56" y="52" width="9" height="9" fill="{BLUE}" class="fade"/>')
     s.append(text(76, 62, "ML ARCHITECTURE RESEARCHER · IIT INDORE", 17, MUTED,
                   MONO, cls="rise", spacing="2.5"))
