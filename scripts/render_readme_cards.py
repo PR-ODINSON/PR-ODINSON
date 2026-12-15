@@ -126,6 +126,17 @@ def fetch_contributions() -> list[dict]:
     url = f"https://github.com/users/{USERNAME}/contributions"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    return parse_contributions(html)
+
+
+def parse_contributions(html: str) -> list[dict]:
+    """Parse calendar HTML into [{date, level, count}], oldest first.
+
+    Split out from the fetch so the parser can be unit-tested against a
+    fixture instead of the live page. Raises if the markup has changed
+    enough that too few days parse, so callers fall back to cached data
+    rather than rendering a near-empty graph.
+    """
     days = {}
     for tag in re.finditer(r'<td[^>]*data-date="\d{4}-\d{2}-\d{2}"[^>]*>', html):
         t = tag.group(0)
