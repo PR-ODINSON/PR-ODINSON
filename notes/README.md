@@ -1,0 +1,9 @@
+# Daily architecture notes
+
+One ML/DL architecture concept a day, explained plainly: what it is, why it exists, the maths that makes it work, and where it breaks. Written as raw material for longer writing, and as a public record of steady work.
+
+The topic backlog lives in [TOPICS.md](TOPICS.md).
+
+## Notes
+
+- 2026-12-18: [Depthwise separable convolutions: the arithmetic behind efficient CNNs](2026-12-18-depthwise-separable-convolutions.md)
