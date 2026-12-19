@@ -6,4 +6,5 @@ The topic backlog lives in [TOPICS.md](TOPICS.md).
 
 ## Notes
 
+- 2026-12-19: [Self-attention as a soft dictionary lookup](2026-12-19-self-attention-as-a-soft-dictionary-lookup.md)
 - 2026-12-18: [Depthwise separable convolutions: the arithmetic behind efficient CNNs](2026-12-18-depthwise-separable-convolutions.md)
