@@ -30,7 +30,7 @@ One topic per day, top to bottom within each section, sections in rotation. Chec
 
 ## Training
 
-- [ ] BatchNorm vs LayerNorm vs GroupNorm: which axes, which failures
+- [x] BatchNorm vs LayerNorm vs GroupNorm: which axes, which failures (2026-12-20)
 - [ ] Weight decay is not L2 under Adam (AdamW)
 - [ ] Learning rate schedules: warmup, cosine, restarts
 - [ ] Gradient clipping and vanishing gradients in RNNs
