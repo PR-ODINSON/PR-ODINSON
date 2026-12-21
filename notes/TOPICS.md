@@ -43,7 +43,7 @@ One topic per day, top to bottom within each section, sections in rotation. Chec
 
 ## Efficiency
 
-- [ ] FLOPs vs latency: arithmetic intensity and memory bandwidth
+- [x] FLOPs vs latency: arithmetic intensity and memory bandwidth (2026-12-21)
 - [ ] Quantization basics: INT8, per-channel scales, calibration
 - [ ] Pruning: magnitude, structured vs unstructured
 - [ ] LoRA: low-rank updates and where to place them
