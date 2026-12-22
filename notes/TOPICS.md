@@ -52,7 +52,7 @@ One topic per day, top to bottom within each section, sections in rotation. Chec
 
 ## LLM systems and agents
 
-- [ ] Tokenization: BPE merges and vocabulary tradeoffs
+- [x] Tokenization: BPE merges and vocabulary tradeoffs (2026-12-22)
 - [ ] RAG failure modes: retrieval, chunking, grounding
 - [ ] Function calling: schemas as contracts
 - [ ] Multi-agent orchestration: planner, workers, verifier

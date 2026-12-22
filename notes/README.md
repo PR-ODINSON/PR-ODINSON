@@ -6,6 +6,7 @@ The topic backlog lives in [TOPICS.md](TOPICS.md).
 
 ## Notes
 
+- 2026-12-22: [Tokenization: BPE merges and vocabulary tradeoffs](2026-12-22-tokenization-bpe-merges-and-vocabulary-tradeoffs.md)
 - 2026-12-21: [FLOPs vs latency: arithmetic intensity and memory bandwidth](2026-12-21-flops-vs-latency-arithmetic-intensity-and-memory-bandwidth.md)
 - 2026-12-20: [BatchNorm vs LayerNorm vs GroupNorm: which axes, which failures](2026-12-20-batchnorm-vs-layernorm-vs-groupnorm.md)
 - 2026-12-19: [Self-attention as a soft dictionary lookup](2026-12-19-self-attention-as-a-soft-dictionary-lookup.md)
