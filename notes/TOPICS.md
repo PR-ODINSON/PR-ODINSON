@@ -61,7 +61,7 @@ One topic per day, top to bottom within each section, sections in rotation. Chec
 
 ## MLOps and deployment
 
-- [ ] FastAPI serving patterns for model endpoints
+- [x] FastAPI serving patterns for model endpoints (2026-12-23)
 - [ ] Docker images for ML: layer caching and size
 - [ ] Experiment tracking with MLflow: what to log
 - [ ] Model monitoring: drift, latency, silent failures
