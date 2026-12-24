@@ -5,7 +5,7 @@ One topic per day, top to bottom within each section, sections in rotation. Chec
 ## Architecture
 
 - [x] Depthwise separable convolutions (2026-12-18)
-- [ ] Residual connections: why identity shortcuts train 100+ layer networks
+- [x] Residual connections: why identity shortcuts train 100+ layer networks (2026-12-24)
 - [ ] Inverted residuals and linear bottlenecks (MobileNetV2)
 - [ ] Squeeze-and-excitation: channel attention for almost free
 - [ ] Grouped convolutions and channel shuffle (ShuffleNet)

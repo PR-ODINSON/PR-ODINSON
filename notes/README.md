@@ -6,6 +6,7 @@ The topic backlog lives in [TOPICS.md](TOPICS.md).
 
 ## Notes
 
+- 2026-12-24: [Residual connections: why identity shortcuts train 100+ layer networks](2026-12-24-residual-connections-identity-shortcuts.md)
 - 2026-12-23: [FastAPI serving patterns for model endpoints](2026-12-23-fastapi-serving-patterns-for-model-endpoints.md)
 - 2026-12-22: [Tokenization: BPE merges and vocabulary tradeoffs](2026-12-22-tokenization-bpe-merges-and-vocabulary-tradeoffs.md)
 - 2026-12-21: [FLOPs vs latency: arithmetic intensity and memory bandwidth](2026-12-21-flops-vs-latency-arithmetic-intensity-and-memory-bandwidth.md)
