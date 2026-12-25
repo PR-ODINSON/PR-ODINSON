@@ -6,6 +6,7 @@ The topic backlog lives in [TOPICS.md](TOPICS.md).
 
 ## Notes
 
+- 2026-12-25: [Multi-head attention: why split heads at all](2026-12-25-multi-head-attention-why-split-heads.md)
 - 2026-12-24: [Residual connections: why identity shortcuts train 100+ layer networks](2026-12-24-residual-connections-identity-shortcuts.md)
 - 2026-12-23: [FastAPI serving patterns for model endpoints](2026-12-23-fastapi-serving-patterns-for-model-endpoints.md)
 - 2026-12-22: [Tokenization: BPE merges and vocabulary tradeoffs](2026-12-22-tokenization-bpe-merges-and-vocabulary-tradeoffs.md)

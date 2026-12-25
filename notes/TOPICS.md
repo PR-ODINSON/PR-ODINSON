@@ -18,7 +18,7 @@ One topic per day, top to bottom within each section, sections in rotation. Chec
 ## Attention and sequence models
 
 - [x] Self-attention as a soft dictionary lookup (2026-12-19)
-- [ ] Multi-head attention: why split heads at all
+- [x] Multi-head attention: why split heads at all (2026-12-25)
 - [ ] Positional encoding: sinusoidal, learned, rotary (RoPE)
 - [ ] KV cache: the memory bill for autoregressive decoding
 - [ ] FlashAttention: IO-awareness beats FLOP counting
