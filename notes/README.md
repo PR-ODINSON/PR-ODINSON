@@ -6,6 +6,7 @@ The topic backlog lives in [TOPICS.md](TOPICS.md).
 
 ## Notes
 
+- 2026-12-26: [Weight decay is not L2 under Adam (AdamW)](2026-12-26-weight-decay-is-not-l2-under-adam.md)
 - 2026-12-25: [Multi-head attention: why split heads at all](2026-12-25-multi-head-attention-why-split-heads.md)
 - 2026-12-24: [Residual connections: why identity shortcuts train 100+ layer networks](2026-12-24-residual-connections-identity-shortcuts.md)
 - 2026-12-23: [FastAPI serving patterns for model endpoints](2026-12-23-fastapi-serving-patterns-for-model-endpoints.md)
